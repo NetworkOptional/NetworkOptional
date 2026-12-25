@@ -4,13 +4,13 @@ Independent, local-first GPL desktop software by Dennis Ayotte. The applications
 
 ## The projects
 
-**[QuietKeep](https://github.com/NetworkOptional/QuietKeep)** — Homelab patching, reboots, Docker releases and vulnerability checks across Linux hosts, managed through verified agents. Release candidate, soaking toward 1.0.
+**[QuietKeep](https://github.com/NetworkOptional/QuietKeep)**: Homelab patching, reboots, Docker releases and vulnerability checks across Linux hosts, managed through verified agents. Release candidate, soaking toward 1.0.
 
-**[Gobble Clock](https://github.com/NetworkOptional/GobbleClock)** — Slow roasted Thanksgiving turkey planning backward from carving time: thawing, reminders, printing and the stuffing decision. Shipping at 1.x.
+**[Gobble Clock](https://github.com/NetworkOptional/GobbleClock)**: Slow roasted Thanksgiving turkey planning backward from carving time: thawing, reminders, printing and the stuffing decision. Shipping at 1.x.
 
-**[QuietLedger](https://github.com/NetworkOptional/QuietLedger)** — Encrypted, local-first personal finance for the desktop. Your ledger never leaves your machine.
+**[QuietLedger](https://github.com/NetworkOptional/QuietLedger)**: Encrypted, local-first personal finance for the desktop. Your ledger never leaves your machine.
 
-**[QuietHealth](https://github.com/NetworkOptional/QuietHealth)** — Private health tracking for weight, GLP-1 doses, medication, food, water, glucose and vitals.
+**[QuietHealth](https://github.com/NetworkOptional/QuietHealth)**: Private health tracking for weight, GLP-1 doses, medication, food, water, glucose and vitals.
 
 ## Links
 

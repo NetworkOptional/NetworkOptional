@@ -1,4 +1,4 @@
-# Network Optional
+# Network Optional™
 
 Independent, local-first GPL desktop software by Dennis Ayotte. The applications are self-contained first: your data stays on your machine, there is no account system, no synchronization service and no telemetry underneath them. If a feature needs the network, it has to earn that access, and it has to be something you can refuse.
 
@@ -15,3 +15,7 @@ Independent, local-first GPL desktop software by Dennis Ayotte. The applications
 ## Links
 
 Project pages, screenshots and downloads live at [networkoptional.com](https://networkoptional.com). The writing behind the software is at [thecaptaindumbass.com](https://thecaptaindumbass.com). Everything is GPL-3.0 unless a repository says otherwise.
+
+---
+
+Network Optional™ is a trademark of Dennis Ayotte. U.S. Trademark Application Serial No. 50280315 is pending.

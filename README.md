@@ -12,6 +12,8 @@ Independent, local-first GPL desktop software by Dennis Ayotte. The applications
 
 **[QuietHealth](https://github.com/NetworkOptional/QuietHealth)**: Private health tracking for weight, GLP-1 doses, medication, food, water, glucose and vitals.
 
+**[QuietShelf](https://github.com/NetworkOptional/QuietShelf)**: Local-first physical video game collection manager and offline playability preservation tracker built in C# and .NET 10. Alpha pre-release.
+
 ## Links
 
 Project pages, screenshots and downloads live at [networkoptional.com](https://networkoptional.com). The writing behind the software is at [The Captain Dumbass®](https://thecaptaindumbass.com). Everything is GPL-3.0 unless a repository says otherwise.

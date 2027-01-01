@@ -16,7 +16,7 @@ Independent, local-first GPL desktop software by Dennis Ayotte. The applications
 
 ## Links
 
-Project pages, screenshots and downloads live at [networkoptional.com](https://networkoptional.com). The writing behind the software is at [The Captain Dumbass®](https://thecaptaindumbass.com). Everything is GPL-3.0 unless a repository says otherwise.
+Project pages, screenshots and downloads live at [networkoptional.com](https://networkoptional.com). The writing behind the software is at [The Captain Dumbass®](https://thecaptaindumbass.com), and companion video walkthroughs live on [YouTube (@NetworkOptional)](https://www.youtube.com/@NetworkOptional). Everything is GPL-3.0 unless a repository says otherwise.
 
 ---
 
